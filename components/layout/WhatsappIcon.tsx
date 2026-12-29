@@ -31,6 +31,14 @@ export default function WhatsappIcon() {
         href={`https://wa.me/254768863372?text=${message}`} target="_blank" 
         className="relative flex items-center justify-center text-white bg-green-500 rounded-full h-16 w-16 shadow-xl transition-transform hover:scale-110">
         <span className="absolute inset-0 rounded-full bg-green-500 opacity-60 animate-ping" />
+        <svg
+          viewBox="0 0 64 56"
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-7 -right-3 z-20 h-11 w-12 rotate-20 drop-shadow-md">
+          <path d="M6 44 Q14 10 44 12 Q54 14 56 26 Q46 20 42 28 Q50 36 54 44 Z" fill="#dc2626" />
+          <rect x="2" y="40" width="56" height="12" rx="6" fill="#ffffff" />
+          <circle cx="56" cy="27" r="6" fill="#ffffff" />
+        </svg>
         <MessageCircleIcon className="relative z-10" />
       </Link>
     </div>
